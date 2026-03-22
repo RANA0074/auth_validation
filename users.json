@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1774155016547,
+    "name": "Aryan Sharma",
+    "email": "aryan@gmail.com",
+    "password": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXNzd29yZCI6IjEyMzQ1Njc4OTAiLCJpYXQiOjE3NzQxNTUwMTZ9.X0oZ-k77I0WLn6i-OxvXbR-vK7gqYvZEKNfIM8u2dRk",
+    "created_at": "2026-03-22T04:50:16.547Z"
+  },
+  {
+    "id": 1774157204870,
+    "name": "a1",
+    "email": "a1@gmail.com",
+    "password": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXNzd29yZCI6IjEyMzQ1Njc4OTAiLCJpYXQiOjE3NzQxNTcyMDR9.rMoqZUdXuvoS_63X0mf2_Z8G1arY_iKohjaejIy5Pp0",
+    "created_at": "2026-03-22T05:26:44.870Z"
+  }
+]
